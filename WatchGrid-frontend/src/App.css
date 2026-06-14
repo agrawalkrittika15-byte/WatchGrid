@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --bg: #0F0F14;
+  --surface: #18181B;
+  --border: #2A2A35;
+  --purple: #A855F7;
+  --purple-hover: #C084FC;
+  --text-primary: #E4E4E7;
+  --text-secondary: #A1A1AA;
+  --radius: 10px;
+  --radius-sm: 6px;
+  --radius-lg: 12px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--purple); border-radius: 10px; }
+
+.btn-primary {
+  background: var(--purple);
+  color: white;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 10px 24px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn-primary:hover { background: var(--purple-hover); transform: scale(1.03); }
+
+.btn-outline {
+  background: transparent;
+  color: var(--purple);
+  border: 1px solid var(--purple);
+  border-radius: var(--radius-sm);
+  padding: 10px 24px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn-outline:hover { background: var(--purple); color: white; }
+
+.section-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0;
+}
+
+.section-title span {
+  color: var(--purple);
+}
+
+/* ─── ANIME MODE ─────────────────────────────────────── */
+body.anime-mode {
+  background: linear-gradient(180deg, #0D0D1A 0%, #0A0A14 100%);
+}
+
+body.anime-mode .btn-primary {
+  background: #EC4899;
+}
+
+body.anime-mode .btn-primary:hover {
+  background: #F472B6;
+}
+
+body.anime-mode .btn-outline {
+  color: #EC4899;
+  border-color: #EC4899;
+}
+
+body.anime-mode .btn-outline:hover {
+  background: #EC4899;
+  color: white;
+}
+
+body.anime-mode ::-webkit-scrollbar-thumb {
+  background: #EC4899;
+}
